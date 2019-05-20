@@ -1,0 +1,1 @@
+This project began in 2018 with John Prozzi and was finished in 2019 by Connor Mullenax. Both were interns at the Cole Service Building. The project aims to alert individuals when they should sell or produce their own power.
